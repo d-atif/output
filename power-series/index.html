@@ -1,7 +1,1863 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0;url=/output/power-series/index.xml" />
-    <meta charset="utf-8" />
-  </head>
-</html>
+<html
+lang="en"><head><meta
+charset="utf-8"><meta
+property="og:title"
+content="Power series"><meta
+property="og:description"
+content="Power series are important, thus the spoiler: every function that's analytic in some neighborhood has a power series representation, i.e. it can be written as a…"><meta
+property="og:image"
+content="https://d-atif.github.io/output/og-image.png"><meta
+property="og:image:width"
+content="1200"><meta
+property="og:image:height"
+content="630"><meta
+property="og:type"
+content="article"><meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"><meta
+name="description"
+content="Power series are important, thus the spoiler: every function that's analytic in some neighborhood has a power series representation, i.e. it can be written as a…"><link
+rel="icon"
+sizes="any"
+href="/output/favicon.ico"><link
+rel="icon"
+type="image/png"
+sizes="32x32"
+href="/output/favicon-32x32.png"><link
+rel="icon"
+type="image/png"
+sizes="16x16"
+href="/output/favicon-16x16.png"><link
+rel="apple-touch-icon"
+href="/output/apple-touch-icon.png"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/output/fonts/inria-sans-v14-latin_latin-ext-regular.woff2"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/output/fonts/inria-sans-v14-latin_latin-ext-300.woff2"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/output/fonts/inria-sans-v14-latin_latin-ext-700.woff2"><script
+type="module">window.manifestHref = '/output/forest.json';</script><link
+rel="stylesheet"
+href="/output/style.css"><link
+rel="stylesheet"
+href="/output/katex.min.css"><script
+src="/output/katex.min.js"
+defer></script><script
+type="module"
+src="/output/min.js"></script><title>Power series</title></head><body><div
+id="main-wrapper"><header
+class="header"><nav
+id="home-link"
+class="nav"><div
+class="logo"><a
+href="/output/index"
+title="home"
+data-hx-target="#main-wrapper"
+data-hx-swap="morph:innerHTML show:window:top">« Home</a></div></nav></header><main
+id="grid-wrapper"><article><section
+class="block"><header><h1><span
+class="taxon"></span>Power series <a
+class="slug"
+href="/output/power-series">[power-series]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Power series are important, thus the spoiler: every function that's analytic in some neighborhood has a power series representation, i.e. it can be written as a power series (in that neighborhood). This also sheds some light on why the functions that are locally representable by a power series are also called analytic (in broader sense; if you thought the overloaded, it kind of isn't.)</p><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b522-2c-20760-29"><header><h1><span
+class="taxon">Theorem. </span> </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\sum _{n}^{\infty } f_n">\sum _{n}^{\infty } f_n</span> be a series of continuous functions on an open set <span
+class="katex-math"
+data-display="inline"
+data-tex="D\subseteq  \mathbb {C}">D\subseteq  \mathbb {C}</span> that converges uniformly to <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> on <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span>. Then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is continuous on <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b763-2c-201204-29"><header><h1><span
+class="taxon">Definition. </span>Power series </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <em>power series</em> is a series of the form <span
+class="katex-math"
+data-display="block"
+data-tex="\sum _{n=0}^{\infty } a_n (z-z_0)^n">\sum _{n=0}^{\infty } a_n (z-z_0)^n</span> where <span
+class="katex-math"
+data-display="inline"
+data-tex="a_n">a_n</span> is a sequence in <span
+class="katex-math"
+data-display="inline"
+data-tex="C">C</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 \in  \mathbb {C}">z_0 \in  \mathbb {C}</span> is an arbitrary point.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">By setting <span
+class="katex-math"
+data-display="inline"
+data-tex="w = z-z_0">w = z-z_0</span>, we can write the series like <span
+class="katex-math"
+data-display="block"
+data-tex="\sum _{n=0}^{\infty } a_n w^n">\sum _{n=0}^{\infty } a_n w^n</span> and we often use this shortcut to talk about power series, by assuming wlog. that <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 = 0">z_0 = 0</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b1207-2c-201907-29"><header><h1><span
+class="taxon">Theorem. </span>Power series convergence criteria </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> be a power series as in the above definition and let <span
+class="katex-math"
+data-display="inline"
+data-tex="L := \limsup \limits _{n \to  \infty } \sqrt [n]{|a_n|}">L := \limsup \limits _{n \to  \infty } \sqrt [n]{|a_n|}</span>.
+        <ol><li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="L = 0">L = 0</span>, then the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> converges for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span>.</li>
+            <li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="L = \infty ">L = \infty </span>, then the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> converges only for <span
+class="katex-math"
+data-display="inline"
+data-tex="z = z_0">z = z_0</span>.</li>
+            <li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="L \in  (0,\infty )">L \in  (0,\infty )</span>, then the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> converges for <span
+class="katex-math"
+data-display="inline"
+data-tex="|z-z_0|&lt;R">|z-z_0|&lt;R</span>, and diverges for <span
+class="katex-math"
+data-display="inline"
+data-tex="|z-z_0| &gt; R">|z-z_0| &gt; R</span>, where <span
+class="katex-math"
+data-display="inline"
+data-tex="R = 1/L">R = 1/L</span>.</li></ol></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">It's immediate that a convergent power series converges absolutely within the disk <span
+class="katex-math"
+data-display="inline"
+data-tex="D(z_0, R)">D(z_0, R)</span>.</p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">The above theorem doesn't give us information whether the power series converges on the boundary (circle) <span
+class="katex-math"
+data-display="inline"
+data-tex="|z-z_0| = R">|z-z_0| = R</span>; it's possible that the series converges only for some points on the boundary, and also that it converges/diverges for every point on the boundary.</p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b2184-2c-202397-29"><header><h1><span
+class="taxon">Definition. </span>Radius of convergence </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">The <span
+class="katex-math"
+data-display="inline"
+data-tex="R=1/L">R=1/L</span> defined in the theorem above is called the <em>radius of convergence</em> of the given power series.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2400-2c-202816-29"><header><h1><span
+class="taxon">Theorem. </span>Uniform convergence on closed disks </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let <span
+class="katex-math"
+data-display="inline"
+data-tex="R \in  0, \lparen  \infty  \rbrack ">R \in  0, \lparen  \infty  \rbrack </span> , then the power series converges uniformly on every closed disk <span
+class="katex-math"
+data-display="inline"
+data-tex="\bar {D}(z_0, R_{\delta })">\bar {D}(z_0, R_{\delta })</span>, where <span
+class="katex-math"
+data-display="inline"
+data-tex="R_{\delta }=R-\delta ">R_{\delta }=R-\delta </span> for any <span
+class="katex-math"
+data-display="inline"
+data-tex="\delta  \in  (0, R)">\delta  \in  (0, R)</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">An immediate corollary of this is that the power series as a function is continuous on <span
+class="katex-math"
+data-display="inline"
+data-tex="D(z_0, R)">D(z_0, R)</span>.</p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">As we saw, the power series is a series whose terms are functions of the form <span
+class="katex-math"
+data-display="inline"
+data-tex="f_n(z):=a_n(z-z_0)^n">f_n(z):=a_n(z-z_0)^n</span> which are holomorphic on the whole complex plane and whose derivative is <span
+class="katex-math"
+data-display="inline"
+data-tex="f_{n}'= na_n(z-z_0)^{n-1}">f_{n}'= na_n(z-z_0)^{n-1}</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Now we are going to focus on the results that say that the power series is a holomorphic function within the disk of convergence, and that we can differentiate the series term by term.</p><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b3219-2c-203569-29"><header><h1><span
+class="taxon">Theorem. </span>Series of derivatives has same radius of convergence </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z) = \sum _{n=0}^{\infty } a_n z^n">f(z) = \sum _{n=0}^{\infty } a_n z^n</span> have a radius of convergence <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span>, then the series of derivatives <span
+class="katex-math"
+data-display="inline"
+data-tex="g(z) = \sum _{n=1}^{\infty } na_n z^{n-1}">g(z) = \sum _{n=1}^{\infty } na_n z^{n-1}</span> also has radius of convergence <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span>.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b3572-2c-204078-29"><header><h1><span
+class="taxon">Theorem. </span>Power series is a holomorphic function within disk of convergence </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z)">f(z)</span> be as in above, and <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span> its radius of convergence. Then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is holomorphic on <span
+class="katex-math"
+data-display="inline"
+data-tex="D(0,R)">D(0,R)</span> and we have <span
+class="katex-math"
+data-display="block"
+data-tex="f'(z) = \sum _{n=1}^{\infty } n a_n z^{n-1}.">f'(z) = \sum _{n=1}^{\infty } n a_n z^{n-1}.</span>
+        In other words, we can differentiate the power series term by term.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">This easily generalizes to the more general shifted power series whose terms are <span
+class="katex-math"
+data-display="inline"
+data-tex="a_n(z-z_0)^{n-1}">a_n(z-z_0)^{n-1}</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b4081-2c-204502-29"><header><h1><span
+class="taxon">Theorem. </span>A power series is inifinitely differentiable in <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span> </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> be a power series and <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span> its radius of convergence. Then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is differentiable for every <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb  N">k \in  \mathbb  N</span> in every point <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  D(z_0, R)">z \in  D(z_0, R)</span> and the following holds: <span
+class="katex-math"
+data-display="block"
+data-tex="f^{(k)}(z) = \sum _{n=k}^{\infty } n(n-1)\dots  (n-(k-1))a_n(z-z_0)^{n-k}.">f^{(k)}(z) = \sum _{n=k}^{\infty } n(n-1)\dots  (n-(k-1))a_n(z-z_0)^{n-k}.</span> (proof by induction)
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b4505-2c-205230-29"><header><h1><span
+class="taxon">Theorem. </span>Uniqueness theorem for power series </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="block"
+data-tex="f(z) := \sum _{n=0}^{\infty }a_n(z-z_0)^n, \quad  g(z):= \sum _{n=0}^{\infty }b_n(z-z_0)^n \ ,">f(z) := \sum _{n=0}^{\infty }a_n(z-z_0)^n, \quad  g(z):= \sum _{n=0}^{\infty }b_n(z-z_0)^n \ ,</span> be two power series that are convergent for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  D(z_0, R)">z \in  D(z_0, R)</span>. Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\{w_k\} \subseteq  D(z_0, R)">\{w_k\} \subseteq  D(z_0, R)</span> be a sequence of complex numbers s.t. <span
+class="katex-math"
+data-display="inline"
+data-tex="\lim _{k \to  \infty }w_k = z_0">\lim _{k \to  \infty }w_k = z_0</span> but <span
+class="katex-math"
+data-display="inline"
+data-tex="w_k \neq  z_0">w_k \neq  z_0</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb {N}">k \in  \mathbb {N}</span>. If <span
+class="katex-math"
+data-display="inline"
+data-tex="f(w_k) = g(w_k)">f(w_k) = g(w_k)</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="k">k</span>, then <span
+class="katex-math"
+data-display="inline"
+data-tex="a_n = b_n">a_n = b_n</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="n\geq  0">n\geq  0</span>, that is, <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z) = g(z)">f(z) = g(z)</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  D(z_0, R).">z \in  D(z_0, R).</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">In other words, if two convergent power series are equal on an countable set of elements of the complex plane, then they are equal (everywhere else).</p></div></section></div></section><footer><section
+class="block"><header><h1><span
+class="taxon"></span>Context </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><section
+class="block"
+data-taxon="Note"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2f0008-2f"><header><h1><span
+class="taxon">Note. </span>Complex analysis review <a
+class="slug"
+href="/output/0008">[0008]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">September 21, 2026</li><li
+class="meta-item"><address
+class="author"><span
+class="link local"><a
+href="/output/atifdegirmendzic">Atif Degirmendzic</a></span></address></li></ul></div></header><div
+class="mainmatter collapsed"><section
+class="block hide-metadata"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2fcompactification-2f"><header><h1><span
+class="taxon"></span>Compactification of the complex plane <a
+class="slug"
+href="/output/compactification">[compactification]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    The set of complex numbers <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> is not compact, but we can compactify it, just like we can do so with the real line <span
+class="katex-math"
+data-display="inline"
+data-tex="\R ">\R </span> (which is also not compact). 
+</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    One way to compactify <span
+class="katex-math"
+data-display="inline"
+data-tex="\R ">\R </span> is to add to it a point at infinity and obtain the set <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\R } = \R  \cup  \{\infty \}">\overline {\R } = \R  \cup  \{\infty \}</span> -- this is called the one-point compactification (distinguishing between <span
+class="katex-math"
+data-display="inline"
+data-tex="\pm  \infty ">\pm  \infty </span> yields the so called two-point compactification). Turns out, <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline  \R ">\overline  \R </span> is homeomorphic to a circle in the Euclidean plane, thus, the unit circle is a nice tangible model of <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline  \R ">\overline  \R </span>. If we put a circle on top of the real line, and let it touch the line at <span
+class="katex-math"
+data-display="inline"
+data-tex="0">0</span>, and if we stereographically project (in 2D sense) all the points of the circle onto the line, we can get a 1-1 correspondence between all the points of the circle and the real line, except for one: the antipodal point of <span
+class="katex-math"
+data-display="inline"
+data-tex="0">0</span>, which we call the north pole; for this <span
+class="katex-math"
+data-display="inline"
+data-tex="\R ">\R </span> won't do, but <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline  \R ">\overline  \R </span> will.
+</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    We can compactify <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> in a similar manner: just do <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}} = \mathbb {C} \cup  \{\infty \}">\overline {\mathbb {C}} = \mathbb {C} \cup  \{\infty \}</span>. A tangible model for this compactification is a sphere, also usually called the <em>Riemann sphere</em>. Conventions may vary, but we can think of it as a sphere placed on the complex plane, touching the <span
+class="katex-math"
+data-display="inline"
+data-tex="xy">xy</span>-plane at <span
+class="katex-math"
+data-display="inline"
+data-tex="(0,0,0)">(0,0,0)</span>, centered at <span
+class="katex-math"
+data-display="inline"
+data-tex="(0,0,1)">(0,0,1)</span>, with a radius of <span
+class="katex-math"
+data-display="inline"
+data-tex="1">1</span>. Then the north pole <span
+class="katex-math"
+data-display="inline"
+data-tex="N">N</span> is at the point <span
+class="katex-math"
+data-display="inline"
+data-tex="(0,0,2)">(0,0,2)</span>. The reason why the Riemann sphere is indeed a model of (ie. homeomorphic to) <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}}">\overline {\mathbb {C}}</span> is again the stereographic projection; in order to map the north pole <span
+class="katex-math"
+data-display="inline"
+data-tex="N">N</span> somewhere, <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> alone won't do, but in <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}}">\overline {\mathbb {C}}</span>, <span
+class="katex-math"
+data-display="inline"
+data-tex="N">N</span> has a natural place to map to: <span
+class="katex-math"
+data-display="inline"
+data-tex="\infty ">\infty </span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">We can define a metric <span
+class="katex-math"
+data-display="inline"
+data-tex="\rho ">\rho </span> on <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}}">\overline {\mathbb {C}}</span> for complex numbers <span
+class="katex-math"
+data-display="inline"
+data-tex="s_1, s_2">s_1, s_2</span> in the following way: <span
+class="katex-math"
+data-display="block"
+data-tex="\rho (s_1,s_2) = \overline {S_1 S_2},">\rho (s_1,s_2) = \overline {S_1 S_2},</span> where <span
+class="katex-math"
+data-display="inline"
+data-tex="S_1, S_2">S_1, S_2</span> are points on the Riemann sphere corresponding to <span
+class="katex-math"
+data-display="inline"
+data-tex="s_1, s_2">s_1, s_2</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">With such metric, <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}}">\overline {\mathbb {C}}</span> is compact, whereas the plain <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> was only locally compact (and unbounded) wrt. to the usual metric.</p></div></section><section
+class="block hide-metadata"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2fbasic-objects-2f"><header><h1><span
+class="taxon"></span>Domains&amp;Curves <a
+class="slug"
+href="/output/basic-objects">[basic-objects]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b109-2c-20854-29"><header><h1><span
+class="taxon">Definition. </span>Domain &amp; Simply connected domain </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    A set <span
+class="katex-math"
+data-display="inline"
+data-tex="D \subseteq  \mathbb {C}">D \subseteq  \mathbb {C}</span> that is both open and connected is called a <em>domain</em>. 
+  </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+     We say that a domain <span
+class="katex-math"
+data-display="inline"
+data-tex="U">U</span> is <em>simply connected</em> if the set <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}\setminus  U">\mathbb {C}\setminus  U</span> has no bounded components. In other words, it's a domain with no holes.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+     A useful characterisation is the theorem that says that <span
+class="katex-math"
+data-display="inline"
+data-tex="U">U</span> is simply connected iff <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}}  \setminus  U">\overline {\mathbb {C}}  \setminus  U</span> is connected.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    A domain that's not simply connected is a <em>multiply connected</em> domain; i.e. it has holes.
+  </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b858-2c-201412-29"><header><h1><span
+class="taxon">Definition. </span>Curve </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        A continuous curve in the complex plane is the image of a continuous complex mapping <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma : [\alpha , \beta ] \to  \mathbb {C}">\gamma : [\alpha , \beta ] \to  \mathbb {C}</span>. It can be described with the equation: <span
+class="katex-math"
+data-display="block"
+data-tex="\gamma (t) = x(t) + iy(t), \quad  t \in  [\alpha , \beta ]">\gamma (t) = x(t) + iy(t), \quad  t \in  [\alpha , \beta ]</span> where <span
+class="katex-math"
+data-display="inline"
+data-tex="x, y">x, y</span> are continuous real functions of <span
+class="katex-math"
+data-display="inline"
+data-tex="t \in  [\alpha , \beta ]">t \in  [\alpha , \beta ]</span>.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        A curve has an orientation: for a positively oriented curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma ">\gamma </span>, we denote the same curve with clockwise orinetation with <span
+class="katex-math"
+data-display="inline"
+data-tex="-\gamma ">-\gamma </span>.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b1415-2c-201620-29"><header><h1><span
+class="taxon">Definition. </span>Jordan (simple) curve </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        A Jordan (or simple) curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma ">\gamma </span> is a curve that has no self-intersections.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b1623-2c-202137-29"><header><h1><span
+class="taxon">Definition. </span>Smooth curves and Contours </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        A continuous curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma ">\gamma </span> in the complex plane is <em>smooth</em> if it can be parametrised with <span
+class="katex-math"
+data-display="inline"
+data-tex="t \in  [\alpha , \beta ]">t \in  [\alpha , \beta ]</span> with a continuously-differentiable mapping, whose derivative has no zeroes for <span
+class="katex-math"
+data-display="inline"
+data-tex="t \in  [\alpha , \beta ]">t \in  [\alpha , \beta ]</span>.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        A <em>piecewise smooth curve</em> is a curve that is made of finitely many smooth curves. More idiomatically, we call such a curve a <em>contour</em>.
+    </p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">Here are some key results regarding these basic notions.</p><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2206-2c-202379-29"><header><h1><span
+class="taxon">Theorem. </span> </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">If <span
+class="katex-math"
+data-display="inline"
+data-tex="K \subset  \mathbb {C}">K \subset  \mathbb {C}</span> is compact, then <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C} \setminus  K">\mathbb {C} \setminus  K</span> has exactly one unbounded component.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2386-2c-202606-29"><header><h1><span
+class="taxon">Theorem. </span>Simply connected domain characterization </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A domain <span
+class="katex-math"
+data-display="inline"
+data-tex="U">U</span> is simply connected iff <span
+class="katex-math"
+data-display="inline"
+data-tex="\overline {\mathbb {C}} \setminus  U">\overline {\mathbb {C}} \setminus  U</span> is connected.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2662-2c-202861-29"><header><h1><span
+class="taxon">Theorem. </span>Open&amp;convex implies simply connected </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Every open convex subset of <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> is a simply connected domain.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2864-2c-203159-29"><header><h1><span
+class="taxon">Theorem. </span>Jordan theorem </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Every simple closed curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma \subset \mathbb {C}">\gamma \subset \mathbb {C}</span> divides <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> in two disjoint domains, of which one is bounded and the other unbounded; <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma ">\gamma </span> is the boundary of both those domains.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b3162-2c-203566-29"><header><h1><span
+class="taxon">Theorem. </span>Curve approximation </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">For a curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma : I \to  \mathbb {C}">\gamma : I \to  \mathbb {C}</span> in <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\varepsilon &gt;0">\varepsilon &gt;0</span> there always exists a piecewise linear curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\tilde  \gamma ">\tilde  \gamma </span> s.t. <span
+class="katex-math"
+data-display="inline"
+data-tex="d(\gamma ,\tilde  \gamma )&lt;\varepsilon ">d(\gamma ,\tilde  \gamma )&lt;\varepsilon </span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">In other words, we can approximate every curve with a piecewise linear curve to an arbitrary precision.</p></div></section></div></section><section
+class="block hide-metadata"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2fholomorphic-functions-2f"><header><h1><span
+class="taxon"></span>Holomorphic functions <a
+class="slug"
+href="/output/holomorphic-functions">[holomorphic-functions]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b81-2c-20602-29"><header><h1><span
+class="taxon">Definition. </span>Analytic&amp;Holomorphic functions </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> be a complex function that's defined on some open disk that contains the point <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>. We say that <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is <em>analytic</em> (or differentiable) in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>, if the following limit exists in <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span>: <span
+class="katex-math"
+data-display="block"
+data-tex="\lim _{z \to  z_0}\frac {f(z)-f(z_0)}{z-z_0}">\lim _{z \to  z_0}\frac {f(z)-f(z_0)}{z-z_0}</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Function <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is <em>holomorphic</em> on a domain <span
+class="katex-math"
+data-display="inline"
+data-tex="U">U</span>, if it's differentiable (analytic) in a neighborhood of every point of the domain <span
+class="katex-math"
+data-display="inline"
+data-tex="U">U</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b605-2c-201731-29"><header><h1><span
+class="taxon">Theorem. </span>Differentiability via Cauchy-Riemann eqs </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z) = u(x,y) + iv(x,y)">f(z) = u(x,y) + iv(x,y)</span>, for <span
+class="katex-math"
+data-display="inline"
+data-tex="x+iy = z \in  D\subseteq  \mathbb {C}">x+iy = z \in  D\subseteq  \mathbb {C}</span>, where <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span> is open; let also <span
+class="katex-math"
+data-display="inline"
+data-tex="(x_0,y_0) = z_0 \in  D">(x_0,y_0) = z_0 \in  D</span>.</p><ol
+xmlns:html="http://www.w3.org/1999/xhtml"><li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is differentiable in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>, then the first order partial derivatives of functions <span
+class="katex-math"
+data-display="inline"
+data-tex="u,v">u,v</span> in point <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span> exist and they satisfy the equations <span
+class="katex-math"
+data-display="block"
+data-tex="u'_x = v'_y,">u'_x = v'_y,</span>
+        <span
+class="katex-math"
+data-display="block"
+data-tex="u'_y = - v'_x.">u'_y = - v'_x.</span> If <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is analytic in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="f'(z_0)">f'(z_0)</span> is continuous, then the partial derivatives of <span
+class="katex-math"
+data-display="inline"
+data-tex="u,v">u,v</span> wrt. to <span
+class="katex-math"
+data-display="inline"
+data-tex="x,y">x,y</span> are continuous.</li>
+        <li>Suppose <span
+class="katex-math"
+data-display="inline"
+data-tex="u,v">u,v</span> have first order partial derivatives in some neighborhood of <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>, and suppose those are continuous funcitons in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>, s.t. the PDEs (C-R equations) above hold. Then function <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is differentiable in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>.</li></ol><p
+xmlns:html="http://www.w3.org/1999/xhtml">Immediate corollary: If <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> doesn't satisfy C-R equations in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 = (x_0, y_0)">z_0 = (x_0, y_0)</span>, then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is not differentiable in that point.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">A geometric interpretation of C-R equations tells us that the gradients of multivariable functions <span
+class="katex-math"
+data-display="inline"
+data-tex="u,v">u,v</span> are orthogonal, if they satisfy C-R.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b1734-2c-202114-29"><header><h1><span
+class="taxon">Definition. </span>Harmonic function </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A function <span
+class="katex-math"
+data-display="inline"
+data-tex="u">u</span> of two real variables is <em>harmonic</em> if it has partial derivatives of first and second order, which are continuous functions, and if it satisfies the Laplace equation in <span
+class="katex-math"
+data-display="inline"
+data-tex="\R ^2">\R ^2</span>: <span
+class="katex-math"
+data-display="block"
+data-tex="\frac {\partial ^2 u}{\partial  x^2} + \frac {\partial ^2 u}{\partial  y^2} = 0.">\frac {\partial ^2 u}{\partial  x^2} + \frac {\partial ^2 u}{\partial  y^2} = 0.</span></p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2117-2c-202426-29"><header><h1><span
+class="taxon">Theorem. </span>Real&amp;imaginary functions of holomorphic functions are harmonic </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        If the function <span
+class="katex-math"
+data-display="inline"
+data-tex="f = u+iv">f = u+iv</span> is holomorphic on an open set <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span>, then the functions <span
+class="katex-math"
+data-display="inline"
+data-tex="u">u</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="v">v</span> are harmonic. (Proof is immediate from the C-R theorem.)
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b2429-2c-202790-29"><header><h1><span
+class="taxon">Definition. </span>Harmonic conjugate </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        If <span
+class="katex-math"
+data-display="inline"
+data-tex="u">u</span> is harmonic on domain <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="v">v</span> is harmonic s.t. <span
+class="katex-math"
+data-display="inline"
+data-tex="u+iv">u+iv</span> is holomorphic, then we say that <span
+class="katex-math"
+data-display="inline"
+data-tex="v">v</span> is the <em>harmonic conjugate</em> of <span
+class="katex-math"
+data-display="inline"
+data-tex="u">u</span>. (<span
+class="katex-math"
+data-display="inline"
+data-tex="v">v</span> is unique up to an additive constant; the next theorem gives us information about existence.)
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2793-2c-203035-29"><header><h1><span
+class="taxon">Theorem. </span>Existence of harmonic conjugate </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        If <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span> is a simply connected domain, and <span
+class="katex-math"
+data-display="inline"
+data-tex="u">u</span> harmonic on <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span>, then there exists a(the) harmonic conjugate of <span
+class="katex-math"
+data-display="inline"
+data-tex="u">u</span>.
+    </p></div></section></div></section><section
+class="block hide-metadata"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2fpower-series-2f"><header><h1><span
+class="taxon"></span>Power series <a
+class="slug"
+href="/output/power-series">[power-series]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Power series are important, thus the spoiler: every function that's analytic in some neighborhood has a power series representation, i.e. it can be written as a power series (in that neighborhood). This also sheds some light on why the functions that are locally representable by a power series are also called analytic (in broader sense; if you thought the overloaded, it kind of isn't.)</p><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b522-2c-20760-29"><header><h1><span
+class="taxon">Theorem. </span> </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\sum _{n}^{\infty } f_n">\sum _{n}^{\infty } f_n</span> be a series of continuous functions on an open set <span
+class="katex-math"
+data-display="inline"
+data-tex="D\subseteq  \mathbb {C}">D\subseteq  \mathbb {C}</span> that converges uniformly to <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> on <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span>. Then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is continuous on <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b763-2c-201204-29"><header><h1><span
+class="taxon">Definition. </span>Power series </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <em>power series</em> is a series of the form <span
+class="katex-math"
+data-display="block"
+data-tex="\sum _{n=0}^{\infty } a_n (z-z_0)^n">\sum _{n=0}^{\infty } a_n (z-z_0)^n</span> where <span
+class="katex-math"
+data-display="inline"
+data-tex="a_n">a_n</span> is a sequence in <span
+class="katex-math"
+data-display="inline"
+data-tex="C">C</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 \in  \mathbb {C}">z_0 \in  \mathbb {C}</span> is an arbitrary point.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">By setting <span
+class="katex-math"
+data-display="inline"
+data-tex="w = z-z_0">w = z-z_0</span>, we can write the series like <span
+class="katex-math"
+data-display="block"
+data-tex="\sum _{n=0}^{\infty } a_n w^n">\sum _{n=0}^{\infty } a_n w^n</span> and we often use this shortcut to talk about power series, by assuming wlog. that <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 = 0">z_0 = 0</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b1207-2c-201907-29"><header><h1><span
+class="taxon">Theorem. </span>Power series convergence criteria </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> be a power series as in the above definition and let <span
+class="katex-math"
+data-display="inline"
+data-tex="L := \limsup \limits _{n \to  \infty } \sqrt [n]{|a_n|}">L := \limsup \limits _{n \to  \infty } \sqrt [n]{|a_n|}</span>.
+        <ol><li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="L = 0">L = 0</span>, then the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> converges for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span>.</li>
+            <li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="L = \infty ">L = \infty </span>, then the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> converges only for <span
+class="katex-math"
+data-display="inline"
+data-tex="z = z_0">z = z_0</span>.</li>
+            <li>If <span
+class="katex-math"
+data-display="inline"
+data-tex="L \in  (0,\infty )">L \in  (0,\infty )</span>, then the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> converges for <span
+class="katex-math"
+data-display="inline"
+data-tex="|z-z_0|&lt;R">|z-z_0|&lt;R</span>, and diverges for <span
+class="katex-math"
+data-display="inline"
+data-tex="|z-z_0| &gt; R">|z-z_0| &gt; R</span>, where <span
+class="katex-math"
+data-display="inline"
+data-tex="R = 1/L">R = 1/L</span>.</li></ol></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">It's immediate that a convergent power series converges absolutely within the disk <span
+class="katex-math"
+data-display="inline"
+data-tex="D(z_0, R)">D(z_0, R)</span>.</p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">The above theorem doesn't give us information whether the power series converges on the boundary (circle) <span
+class="katex-math"
+data-display="inline"
+data-tex="|z-z_0| = R">|z-z_0| = R</span>; it's possible that the series converges only for some points on the boundary, and also that it converges/diverges for every point on the boundary.</p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b2184-2c-202397-29"><header><h1><span
+class="taxon">Definition. </span>Radius of convergence </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">The <span
+class="katex-math"
+data-display="inline"
+data-tex="R=1/L">R=1/L</span> defined in the theorem above is called the <em>radius of convergence</em> of the given power series.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b2400-2c-202816-29"><header><h1><span
+class="taxon">Theorem. </span>Uniform convergence on closed disks </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let <span
+class="katex-math"
+data-display="inline"
+data-tex="R \in  0, \lparen  \infty  \rbrack ">R \in  0, \lparen  \infty  \rbrack </span> , then the power series converges uniformly on every closed disk <span
+class="katex-math"
+data-display="inline"
+data-tex="\bar {D}(z_0, R_{\delta })">\bar {D}(z_0, R_{\delta })</span>, where <span
+class="katex-math"
+data-display="inline"
+data-tex="R_{\delta }=R-\delta ">R_{\delta }=R-\delta </span> for any <span
+class="katex-math"
+data-display="inline"
+data-tex="\delta  \in  (0, R)">\delta  \in  (0, R)</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">An immediate corollary of this is that the power series as a function is continuous on <span
+class="katex-math"
+data-display="inline"
+data-tex="D(z_0, R)">D(z_0, R)</span>.</p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">As we saw, the power series is a series whose terms are functions of the form <span
+class="katex-math"
+data-display="inline"
+data-tex="f_n(z):=a_n(z-z_0)^n">f_n(z):=a_n(z-z_0)^n</span> which are holomorphic on the whole complex plane and whose derivative is <span
+class="katex-math"
+data-display="inline"
+data-tex="f_{n}'= na_n(z-z_0)^{n-1}">f_{n}'= na_n(z-z_0)^{n-1}</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Now we are going to focus on the results that say that the power series is a holomorphic function within the disk of convergence, and that we can differentiate the series term by term.</p><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b3219-2c-203569-29"><header><h1><span
+class="taxon">Theorem. </span>Series of derivatives has same radius of convergence </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let the power series <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z) = \sum _{n=0}^{\infty } a_n z^n">f(z) = \sum _{n=0}^{\infty } a_n z^n</span> have a radius of convergence <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span>, then the series of derivatives <span
+class="katex-math"
+data-display="inline"
+data-tex="g(z) = \sum _{n=1}^{\infty } na_n z^{n-1}">g(z) = \sum _{n=1}^{\infty } na_n z^{n-1}</span> also has radius of convergence <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span>.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b3572-2c-204078-29"><header><h1><span
+class="taxon">Theorem. </span>Power series is a holomorphic function within disk of convergence </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z)">f(z)</span> be as in above, and <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span> its radius of convergence. Then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is holomorphic on <span
+class="katex-math"
+data-display="inline"
+data-tex="D(0,R)">D(0,R)</span> and we have <span
+class="katex-math"
+data-display="block"
+data-tex="f'(z) = \sum _{n=1}^{\infty } n a_n z^{n-1}.">f'(z) = \sum _{n=1}^{\infty } n a_n z^{n-1}.</span>
+        In other words, we can differentiate the power series term by term.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">This easily generalizes to the more general shifted power series whose terms are <span
+class="katex-math"
+data-display="inline"
+data-tex="a_n(z-z_0)^{n-1}">a_n(z-z_0)^{n-1}</span>.</p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b4081-2c-204502-29"><header><h1><span
+class="taxon">Theorem. </span>A power series is inifinitely differentiable in <span
+class="katex-math"
+data-display="inline"
+data-tex="D">D</span> </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> be a power series and <span
+class="katex-math"
+data-display="inline"
+data-tex="R">R</span> its radius of convergence. Then <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> is differentiable for every <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb  N">k \in  \mathbb  N</span> in every point <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  D(z_0, R)">z \in  D(z_0, R)</span> and the following holds: <span
+class="katex-math"
+data-display="block"
+data-tex="f^{(k)}(z) = \sum _{n=k}^{\infty } n(n-1)\dots  (n-(k-1))a_n(z-z_0)^{n-k}.">f^{(k)}(z) = \sum _{n=k}^{\infty } n(n-1)\dots  (n-(k-1))a_n(z-z_0)^{n-k}.</span> (proof by induction)
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b4505-2c-205230-29"><header><h1><span
+class="taxon">Theorem. </span>Uniqueness theorem for power series </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="block"
+data-tex="f(z) := \sum _{n=0}^{\infty }a_n(z-z_0)^n, \quad  g(z):= \sum _{n=0}^{\infty }b_n(z-z_0)^n \ ,">f(z) := \sum _{n=0}^{\infty }a_n(z-z_0)^n, \quad  g(z):= \sum _{n=0}^{\infty }b_n(z-z_0)^n \ ,</span> be two power series that are convergent for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  D(z_0, R)">z \in  D(z_0, R)</span>. Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\{w_k\} \subseteq  D(z_0, R)">\{w_k\} \subseteq  D(z_0, R)</span> be a sequence of complex numbers s.t. <span
+class="katex-math"
+data-display="inline"
+data-tex="\lim _{k \to  \infty }w_k = z_0">\lim _{k \to  \infty }w_k = z_0</span> but <span
+class="katex-math"
+data-display="inline"
+data-tex="w_k \neq  z_0">w_k \neq  z_0</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb {N}">k \in  \mathbb {N}</span>. If <span
+class="katex-math"
+data-display="inline"
+data-tex="f(w_k) = g(w_k)">f(w_k) = g(w_k)</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="k">k</span>, then <span
+class="katex-math"
+data-display="inline"
+data-tex="a_n = b_n">a_n = b_n</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="n\geq  0">n\geq  0</span>, that is, <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z) = g(z)">f(z) = g(z)</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  D(z_0, R).">z \in  D(z_0, R).</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">In other words, if two convergent power series are equal on an countable set of elements of the complex plane, then they are equal (everywhere else).</p></div></section></div></section><section
+class="block hide-metadata"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2felementary-functions-2f"><header><h1><span
+class="taxon"></span>Elementary functions <a
+class="slug"
+href="/output/elementary-functions">[elementary-functions]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">There are two important elementary functions, from which other elementary functions, like trigonometric, hyperbolic or power functions can be defined. Those two functions are the exponential function and the logarithm.</p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b438-2c-201225-29"><header><h1><span
+class="taxon">Definition. </span>Exponential function </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        The function <span
+class="katex-math"
+data-display="inline"
+data-tex="e^z: \mathbb {C} \to  \mathbb {C}">e^z: \mathbb {C} \to  \mathbb {C}</span> (or <span
+class="katex-math"
+data-display="inline"
+data-tex="\text {exp}(z)">\text {exp}(z)</span>) is defined as the value of the following convergent power series: <span
+class="katex-math"
+data-display="block"
+data-tex="e^z := \sum _{n=0}^{\infty }\frac {z^n}{n!} \ .">e^z := \sum _{n=0}^{\infty }\frac {z^n}{n!} \ .</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">The complex exponential function has the same properties as its real counterpart.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Based on what we said earlier, it's easy to see that <span
+class="katex-math"
+data-display="inline"
+data-tex="e^z">e^z</span> is holomorphic on <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> and that <span
+class="katex-math"
+data-display="inline"
+data-tex="(e^z)' = e^z">(e^z)' = e^z</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span>. It's also the only such function, ie. the only function for which <span
+class="katex-math"
+data-display="inline"
+data-tex="f'(z) = f(z)">f'(z) = f(z)</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="f(0) = 1">f(0) = 1</span> holds, and this can be used as an equivalent definition of the exponential function, namely, we can define it for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span> as <span
+class="katex-math"
+data-display="block"
+data-tex="e^z : = e^x (\cos  y + i \sin  y).">e^z : = e^x (\cos  y + i \sin  y).</span></p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let us now observe how the exponential function behaves in the complex plane.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">For <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {R}">z \in  \mathbb {R}</span>, <span
+class="katex-math"
+data-display="inline"
+data-tex="e^z">e^z</span> maps <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> to <span
+class="katex-math"
+data-display="inline"
+data-tex="(0, \infty )">(0, \infty )</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">For a fixed <span
+class="katex-math"
+data-display="inline"
+data-tex="y_0">y_0</span>, <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C} \ni  z = x + iy_0">\mathbb {C} \ni  z = x + iy_0</span> is a horizontal line. Let's see to what this line gets mapped to via the exp function. By the division algorithm, we can get <span
+class="katex-math"
+data-display="inline"
+data-tex="y_0 = k\cdot  2\pi  + r">y_0 = k\cdot  2\pi  + r</span> etc. then we have <span
+class="katex-math"
+data-display="inline"
+data-tex="e^z = e^x e^{ir} = e^x (\cos  r + i \sin  r), ">e^z = e^x e^{ir} = e^x (\cos  r + i \sin  r), </span> which is a ray from the origin, making an angle of <span
+class="katex-math"
+data-display="inline"
+data-tex="r">r</span> with the positive real axis.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Consider now a vertical line <span
+class="katex-math"
+data-display="inline"
+data-tex="z = x_0 + iy">z = x_0 + iy</span>. We can see that a vertical line gets mapped to a circle of radius <span
+class="katex-math"
+data-display="inline"
+data-tex="e^{x_0}">e^{x_0}</span>, since <span
+class="katex-math"
+data-display="inline"
+data-tex="e^z = e^{x_0}(\cos  y + i \sin  y).">e^z = e^{x_0}(\cos  y + i \sin  y).</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">It can easily be shown that the exponential is injective on every horizontal strip <span
+class="katex-math"
+data-display="inline"
+data-tex=" \{z \in  \mathbb {C} : a &lt; \text {Im}(z) \leq  a + 2 \pi  \} "> \{z \in  \mathbb {C} : a &lt; \text {Im}(z) \leq  a + 2 \pi  \} </span> of the complex plane, for any <span
+class="katex-math"
+data-display="inline"
+data-tex="a \in  \mathbb {R}">a \in  \mathbb {R}</span>, and it maps this strip to the whole complex plane.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">From the above we deduce that for a given point <span
+class="katex-math"
+data-display="inline"
+data-tex="w_0 = |w_0|e^{i\text {Arg}(w_0)}">w_0 = |w_0|e^{i\text {Arg}(w_0)}</span> of the <span
+class="katex-math"
+data-display="inline"
+data-tex="w">w</span>-plane there's infinitely many points of the <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>-plane that map into <span
+class="katex-math"
+data-display="inline"
+data-tex="w_0">w_0</span>. Those points are <span
+class="katex-math"
+data-display="inline"
+data-tex="z_k(w_0) = \log (|w_0|) + i\text {Arg}(w_0)+2\pi  i k">z_k(w_0) = \log (|w_0|) + i\text {Arg}(w_0)+2\pi  i k</span>, for any <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb {Z}">k \in  \mathbb {Z}</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">We can now move onto the complex logarithm.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">The real exponential function is a bijective mapping from <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {R}">\mathbb {R}</span> to <span
+class="katex-math"
+data-display="inline"
+data-tex="(0,\infty )">(0,\infty )</span>, and as such it had an inverse function, namely the logarithm. However, as we have seen in the last paragraph above, the exponential function is not injective, so it's less clear how we should go about defining the complex logarithm. For starters, we will define it as a multi-valued function, but we will see that from there we can obtain a well behaved "norma" single-valued function (by choosing a specific <em>branch</em> of the complex log).</p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b2969-2c-203748-29"><header><h1><span
+class="taxon">Definition. </span>Logarithm </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        For <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C} \setminus  \{0\}">z \in  \mathbb {C} \setminus  \{0\}</span> the complex logarithm is defined as a multi-valued function defined with: <span
+class="katex-math"
+data-display="block"
+data-tex="\ln  z = \log  |z| + i \text {arg}(z) = i \text {Arg}(z) + 2k\pi  i \ , \ k \in  \mathbb {Z} \ .">\ln  z = \log  |z| + i \text {arg}(z) = i \text {Arg}(z) + 2k\pi  i \ , \ k \in  \mathbb {Z} \ .</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        The <em>principal value</em> (or the main branch) of the log function is the single-valued function <span
+class="katex-math"
+data-display="block"
+data-tex="\text {Log}(z) = \log  |z| + i\text {Arg}(z).">\text {Log}(z) = \log  |z| + i\text {Arg}(z).</span> This is the unique inverse of the exponential map when we restrict it to the horizontal strip <span
+class="katex-math"
+data-display="inline"
+data-tex="\{z \in  \mathbb {C} : -\pi  &lt; \text {Im}(z) \leq  \pi  \}.">\{z \in  \mathbb {C} : -\pi  &lt; \text {Im}(z) \leq  \pi  \}.</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">It follows immediately from the Cauchy-Riemann equations that the principal value is a holomorphic function on <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C} \setminus  \{0\}">\mathbb {C} \setminus  \{0\}</span> and its derivative is <span
+class="katex-math"
+data-display="inline"
+data-tex="1/z">1/z</span>.</p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">For example, all values of <span
+class="katex-math"
+data-display="inline"
+data-tex="\log  3">\log  3</span> are <span
+class="katex-math"
+data-display="inline"
+data-tex="\ln  3 + 2k\pi  i, \ k \in  \mathbb {Z}">\ln  3 + 2k\pi  i, \ k \in  \mathbb {Z}</span>, ie. there's infinitely many of them.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let's observe how <span
+class="katex-math"
+data-display="inline"
+data-tex="\text {Log}(z)">\text {Log}(z)</span> maps the cut <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>-plane <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C} \setminus  \lparen  -\infty , 0 \rbrack  ">\mathbb {C} \setminus  \lparen  -\infty , 0 \rbrack  </span> on the <span
+class="katex-math"
+data-display="inline"
+data-tex="w">w</span>-plane.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">As we have seen in the exp function section, the ray <span
+class="katex-math"
+data-display="inline"
+data-tex="\text {Arg}(z) = \theta _0">\text {Arg}(z) = \theta _0</span> maps to the horizontal line <span
+class="katex-math"
+data-display="inline"
+data-tex="\text {Im}(w) = \theta _0">\text {Im}(w) = \theta _0</span>. As <span
+class="katex-math"
+data-display="inline"
+data-tex="\theta _0">\theta _0</span> varies in <span
+class="katex-math"
+data-display="inline"
+data-tex="(-\pi , \pi )">(-\pi , \pi )</span>, the corresponding rays fill the whole cut <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>-plane. Thus the cut <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>-plane maps via <span
+class="katex-math"
+data-display="inline"
+data-tex="\text {Log}(z)">\text {Log}(z)</span> onto the horizontal strip <span
+class="katex-math"
+data-display="inline"
+data-tex="\{w \in  \mathbb {C} : -\pi  &lt; \text {Im}(w)&lt; \pi  \}">\{w \in  \mathbb {C} : -\pi  &lt; \text {Im}(w)&lt; \pi  \}</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let's now show how to construct the Riemann surface of the complex log function.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Observe the sequence of functions <span
+class="katex-math"
+data-display="inline"
+data-tex="f_k(z) = w_k = \ln  |z| + i \text {Arg}(z) + 2k \pi  i, \ k \in  \mathbb {Z}">f_k(z) = w_k = \ln  |z| + i \text {Arg}(z) + 2k \pi  i, \ k \in  \mathbb {Z}</span>, ie. the sequence of the branches of the log function, on the cut <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>-plane <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}\setminus \lparen  -\infty , 0 \rbrack ">\mathbb {C}\setminus \lparen  -\infty , 0 \rbrack </span>. By the same reasoning above as for the main branch <span
+class="katex-math"
+data-display="inline"
+data-tex="f_0">f_0</span>, we have that all branches <span
+class="katex-math"
+data-display="inline"
+data-tex="f_k">f_k</span> map <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C} \setminus  \lparen  -\infty , 0 \rbrack  ">\mathbb {C} \setminus  \lparen  -\infty , 0 \rbrack  </span> onto the horizontal strip <span
+class="katex-math"
+data-display="inline"
+data-tex="\{w \in  \mathbb {C} : 2k\pi  - \pi  &lt; \text {Im}(w) &lt; 2k\pi  + \pi \}">\{w \in  \mathbb {C} : 2k\pi  - \pi  &lt; \text {Im}(w) &lt; 2k\pi  + \pi \}</span>. Now for every <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb {Z}">k \in  \mathbb {Z}</span> we can define <span
+class="katex-math"
+data-display="inline"
+data-tex="S_k := \mathbb {C} \setminus  \lparen  -\infty , 0 \rbrack  ">S_k := \mathbb {C} \setminus  \lparen  -\infty , 0 \rbrack  </span>. Now, we can obtain a surface <span
+class="katex-math"
+data-display="inline"
+data-tex="S">S</span> by glueing <span
+class="katex-math"
+data-display="inline"
+data-tex="S_k">S_k</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="S_{k-1}">S_{k-1}</span> along their cuts in the following way: the part above the cut of <span
+class="katex-math"
+data-display="inline"
+data-tex="S_k">S_k</span>, ie. the part that's in the strictly positive half-plane we glue to the part below the cut of <span
+class="katex-math"
+data-display="inline"
+data-tex="S_{k-1}">S_{k-1}</span>, ie. the part that's in the negative half-plane; we proceed inductively for every <span
+class="katex-math"
+data-display="inline"
+data-tex="k">k</span>. What did we achieve with this? Well, let's look at the following limits for <span
+class="katex-math"
+data-display="inline"
+data-tex="k">k</span>-th branches: <span
+class="katex-math"
+data-display="block"
+data-tex="\lim \limits _{z \to  r+i0} f_k(z) = \ln  |r| + i(2k+1)\pi , \quad  \lim \limits _{z \to  r-i0} f_k(z) = \ln  |r| + i(2k-1)\pi  = \lim \limits _{z \to  r+i0} f_{k-1}(z).">\lim \limits _{z \to  r+i0} f_k(z) = \ln  |r| + i(2k+1)\pi , \quad  \lim \limits _{z \to  r-i0} f_k(z) = \ln  |r| + i(2k-1)\pi  = \lim \limits _{z \to  r+i0} f_{k-1}(z).</span> This enables us that the function <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z):S \to  \mathbb {C}, \  f(z):= f_k(z)">f(z):S \to  \mathbb {C}, \  f(z):= f_k(z)</span> for <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  S_k">z \in  S_k</span> becomes continuous. Moreover, <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z) = \log  z">f(z) = \log  z</span>, in the sense that values of <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z)">f(z)</span> coincide with <span
+class="katex-math"
+data-display="inline"
+data-tex="\log  z">\log  z</span> for points of the surface <span
+class="katex-math"
+data-display="inline"
+data-tex="S">S</span> that correspond to the complex numbers <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>. Such constructed surface <span
+class="katex-math"
+data-display="inline"
+data-tex="S">S</span> is the <em>Riemann surface of the complex logarithm function</em>. Since there's a bijective correspondence between <span
+class="katex-math"
+data-display="inline"
+data-tex="S">S</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C} \setminus  \{0\}">\mathbb {C} \setminus  \{0\}</span>, this surface can be viewed as a sphere with its points at the north and south poles removed.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">For non-principal branches the following identity holds: <span
+class="katex-math"
+data-display="inline"
+data-tex="\log (zw) = \log  z + \log  w">\log (zw) = \log  z + \log  w</span>. For the principal branch for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z,w \in  \mathbb {C} \setminus  \{0\}">z,w \in  \mathbb {C} \setminus  \{0\}</span> we have <span
+class="katex-math"
+data-display="inline"
+data-tex="\text {Log}(zw) = \text {Log}(z) + \text {Log}(w) + 2k\pi  i">\text {Log}(zw) = \text {Log}(z) + \text {Log}(w) + 2k\pi  i</span>, for some <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \{-1,0,1\}">k \in  \{-1,0,1\}</span>.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">Now we can move onto defining other elementary functions that are defined ontop of the exp function and the log function.</p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b6485-2c-206932-29"><header><h1><span
+class="taxon">Definition. </span>Cos and Sin </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Functions <span
+class="katex-math"
+data-display="inline"
+data-tex="\cos  z">\cos  z</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\sin  z">\sin  z</span> are defined for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span> with: <span
+class="katex-math"
+data-display="block"
+data-tex="\cos  z := \frac {1}{2}(e^{iz}+e^{-iz}) \ ,">\cos  z := \frac {1}{2}(e^{iz}+e^{-iz}) \ ,</span> <span
+class="katex-math"
+data-display="block"
+data-tex="\sin  z := \frac {1}{2i}(e^{iz}-e^{-iz}) \ .">\sin  z := \frac {1}{2i}(e^{iz}-e^{-iz}) \ .</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        For example the set of solutions of <span
+class="katex-math"
+data-display="inline"
+data-tex="\sin  z = 0">\sin  z = 0</span> is <span
+class="katex-math"
+data-display="inline"
+data-tex="\{k\pi :k \in  \mathbb {Z}\}">\{k\pi :k \in  \mathbb {Z}\}</span>, and the set of solutions of <span
+class="katex-math"
+data-display="inline"
+data-tex="\cos  z = 0">\cos  z = 0</span> is <span
+class="katex-math"
+data-display="inline"
+data-tex="\{\pi  /2 + k\pi  : k \in  Z\}">\{\pi  /2 + k\pi  : k \in  Z\}</span>.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b6935-2c-207264-29"><header><h1><span
+class="taxon">Definition. </span>Tan and Cot </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml"><span
+class="katex-math"
+data-display="block"
+data-tex="\tan  z := \frac {\sin  z}{\cos  z} \text { for } z \in  \mathbb {C} \setminus  \{\frac {\pi }{2} + k\pi  : k \in  \mathbb {Z} \} \ ,">\tan  z := \frac {\sin  z}{\cos  z} \text { for } z \in  \mathbb {C} \setminus  \{\frac {\pi }{2} + k\pi  : k \in  \mathbb {Z} \} \ ,</span>
+        and
+        <span
+class="katex-math"
+data-display="block"
+data-tex="\cot  z := \frac {\cos  z}{\sin  z} \text { for } z \in  \mathbb {C} \setminus  \{k\pi  : k \in  \mathbb {Z} \} \ .">\cot  z := \frac {\cos  z}{\sin  z} \text { for } z \in  \mathbb {C} \setminus  \{k\pi  : k \in  \mathbb {Z} \} \ .</span></p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">Complex trigonometric functions obey the usual analogous identities as their areal counterparts. Sin and cos are also obviously holomorphic on the whole complex plane and their derivatives are analogous to the one's in real analysis.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">The following could've been a definition of the <span
+class="katex-math"
+data-display="inline"
+data-tex="\cos ">\cos </span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\sin ">\sin </span> functions.</p><section
+class="block hide-metadata"
+data-taxon="Proposition"
+id="id--5b7590-2c-207945-29"><header><h1><span
+class="taxon">Proposition. </span>Taylor series of cos and sin </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        For all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span> it holds <span
+class="katex-math"
+data-display="block"
+data-tex="\cos  z = \sum \limits _{n=0}^{\infty } \frac {(-1)^n z^{2n}}{(2n)!} \ ,">\cos  z = \sum \limits _{n=0}^{\infty } \frac {(-1)^n z^{2n}}{(2n)!} \ ,</span> <span
+class="katex-math"
+data-display="block"
+data-tex="\sin  z = \sum \limits _{n=0}^{\infty } \frac {(-1)^n z^{2n+1}}{(2n+1)!}.">\sin  z = \sum \limits _{n=0}^{\infty } \frac {(-1)^n z^{2n+1}}{(2n+1)!}.</span> Both of these series converge absolutely and uniformly.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b7948-2c-208209-29"><header><h1><span
+class="taxon">Definition. </span>Cosh and Sinh </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        We define <span
+class="katex-math"
+data-display="inline"
+data-tex="\cosh  z">\cosh  z</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\sinh  z">\sinh  z</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span> with: <span
+class="katex-math"
+data-display="block"
+data-tex=" \cosh  z := \frac {1}{2}(e^{z} + e^{-z}), "> \cosh  z := \frac {1}{2}(e^{z} + e^{-z}), </span> <span
+class="katex-math"
+data-display="block"
+data-tex="\sinh  z := \frac {1}{2}(e^{z} - e^{-z}).">\sinh  z := \frac {1}{2}(e^{z} - e^{-z}).</span></p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">From the so far listed definitions, it's straightforward to see that <span
+class="katex-math"
+data-display="inline"
+data-tex="\sin  z = 1/i \sinh (iz) = -i \sinh  (iz)">\sin  z = 1/i \sinh (iz) = -i \sinh  (iz)</span> and that <span
+class="katex-math"
+data-display="inline"
+data-tex="\cos  z = \cosh  (iz)">\cos  z = \cosh  (iz)</span>.</p><section
+class="block hide-metadata"
+data-taxon="Proposition"
+id="id--5b8361-2c-209112-29"><header><h1><span
+class="taxon">Proposition. </span>Properties of sinh and cosh </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><ol
+xmlns:html="http://www.w3.org/1999/xhtml"><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\sinh  z">\sinh  z</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\cosh  z">\cosh  z</span> are periodic of period <span
+class="katex-math"
+data-display="inline"
+data-tex="2\pi  i">2\pi  i</span>.
+        </li>
+        <li><span
+class="katex-math"
+data-display="inline"
+data-tex="\cosh  z">\cosh  z</span> is even and <span
+class="katex-math"
+data-display="inline"
+data-tex="\sinh  z">\sinh  z</span> is odd.
+        </li>
+        <li>
+            For all <span
+class="katex-math"
+data-display="inline"
+data-tex="z,w \in  \mathbb {C}">z,w \in  \mathbb {C}</span> additive formulas hold.
+        </li>
+        <li><span
+class="katex-math"
+data-display="inline"
+data-tex="\sinh  z">\sinh  z</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\cosh  z">\cosh  z</span> are holomorphic on <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathbb {C}">\mathbb {C}</span> and their derivatives are the usual ones.
+        </li>
+        <li>
+            For all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span> the equality holds <span
+class="katex-math"
+data-display="inline"
+data-tex="\cosh ^2 z - \sinh ^2 z =1">\cosh ^2 z - \sinh ^2 z =1</span>.
+        </li></ol><p
+xmlns:html="http://www.w3.org/1999/xhtml">Let us note here that <span
+class="katex-math"
+data-display="inline"
+data-tex="x^2 - y^2 = 1">x^2 - y^2 = 1</span> is the equation of the central unit hyperbola in the plane, that's where the "hyperbolic" comes from.</p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    For example, the solutions of the equation <span
+class="katex-math"
+data-display="inline"
+data-tex="\sinh  z = 0">\sinh  z = 0</span> is the set <span
+class="katex-math"
+data-display="inline"
+data-tex="\{k\pi  i : k \in  \mathbb {Z} \}">\{k\pi  i : k \in  \mathbb {Z} \}</span> and the set of solutions of <span
+class="katex-math"
+data-display="inline"
+data-tex="\cosh  z = 0">\cosh  z = 0</span> is <span
+class="katex-math"
+data-display="inline"
+data-tex="\{\pi  i /2 + k\pi  i : k \in  \mathbb {Z}\}.">\{\pi  i /2 + k\pi  i : k \in  \mathbb {Z}\}.</span></p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b9304-2c-209596-29"><header><h1><span
+class="taxon">Definition. </span>Tanh and Coth </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml"><span
+class="katex-math"
+data-display="block"
+data-tex="\tanh  z := \frac {\sinh  z}{\cosh  z}, \ z \in  \mathbb {C} \setminus  \{\pi  i/2 + k\pi  i : k \in  \mathbb {Z}\},">\tanh  z := \frac {\sinh  z}{\cosh  z}, \ z \in  \mathbb {C} \setminus  \{\pi  i/2 + k\pi  i : k \in  \mathbb {Z}\},</span> <span
+class="katex-math"
+data-display="block"
+data-tex="\coth  z := \frac {\cosh  z}{\sinh  z}, \ z \in  \mathbb {C} \setminus  \{k\pi  i : k \in  \mathbb {Z}\ \} \ .">\coth  z := \frac {\cosh  z}{\sinh  z}, \ z \in  \mathbb {C} \setminus  \{k\pi  i : k \in  \mathbb {Z}\ \} \ .</span></p></div></section><section
+class="block hide-metadata"
+data-taxon="Proposition"
+id="id--5b9599-2c-209887-29"><header><h1><span
+class="taxon">Proposition. </span>Taylor series of cos and sin </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        For all <span
+class="katex-math"
+data-display="inline"
+data-tex="z \in  \mathbb {C}">z \in  \mathbb {C}</span> it holds <span
+class="katex-math"
+data-display="block"
+data-tex="\cosh  z = \sum \limits _{n=0}^{\infty }\frac {z^{2n}}{(2n)!} \ ,">\cosh  z = \sum \limits _{n=0}^{\infty }\frac {z^{2n}}{(2n)!} \ ,</span> <span
+class="katex-math"
+data-display="block"
+data-tex="\sinh  z = \sum \limits _{n=0}^{\infty }\frac {z^{2n+1}}{(2n+1)!} \ .">\sinh  z = \sum \limits _{n=0}^{\infty }\frac {z^{2n+1}}{(2n+1)!} \ .</span></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b9890-2c-2010378-29"><header><h1><span
+class="taxon">Definition. </span>Power map </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\alpha  \in  \mathbb {C}\setminus \{0\}">\alpha  \in  \mathbb {C}\setminus \{0\}</span>. The <em>complex power function</em> <span
+class="katex-math"
+data-display="inline"
+data-tex="z^\alpha ">z^\alpha </span> is defined as a multi-valued function in the following way: <span
+class="katex-math"
+data-display="block"
+data-tex="z^\alpha  : = e^{\alpha  \ln  z} \ , \ \text {for } k \in  \mathbb {Z}.">z^\alpha  : = e^{\alpha  \ln  z} \ , \ \text {for } k \in  \mathbb {Z}.</span></p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        We immediately observe <span
+class="katex-math"
+data-display="block"
+data-tex="z^\alpha  : = e^{\alpha  \ln  z} = e^{\alpha (\log  |z| + i\text {Arg}(z) + 2k \pi  i)} = e^{\alpha  \text {Log}(z)}e^{2\alpha  k \pi  i \ .}">z^\alpha  : = e^{\alpha  \ln  z} = e^{\alpha (\log  |z| + i\text {Arg}(z) + 2k \pi  i)} = e^{\alpha  \text {Log}(z)}e^{2\alpha  k \pi  i \ .}</span></p></div></section><p
+xmlns:html="http://www.w3.org/1999/xhtml">Some remarks are in order.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    The power function <span
+class="katex-math"
+data-display="inline"
+data-tex="z^\alpha ">z^\alpha </span> is single-valued if <span
+class="katex-math"
+data-display="inline"
+data-tex="\alpha  \in  \mathbb {Z}">\alpha  \in  \mathbb {Z}</span>, since then <span
+class="katex-math"
+data-display="inline"
+data-tex="e^{2\alpha  k \pi  i} = 1">e^{2\alpha  k \pi  i} = 1</span> for all <span
+class="katex-math"
+data-display="inline"
+data-tex="k \in  \mathbb {Z}">k \in  \mathbb {Z}</span>. For <span
+class="katex-math"
+data-display="inline"
+data-tex="\alpha  &gt; 0">\alpha  &gt; 0</span>, it can also be defined in <span
+class="katex-math"
+data-display="inline"
+data-tex="z=0">z=0</span> (by continuity).
+</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    If <span
+class="katex-math"
+data-display="inline"
+data-tex="\alpha  = 1/n">\alpha  = 1/n</span> for <span
+class="katex-math"
+data-display="inline"
+data-tex="n \in  \mathbb {N}">n \in  \mathbb {N}</span>, then <span
+class="katex-math"
+data-display="inline"
+data-tex="e^{2k\pi  i/n}">e^{2k\pi  i/n}</span> evaluates to exactly <span
+class="katex-math"
+data-display="inline"
+data-tex="n">n</span> different values (<span
+class="katex-math"
+data-display="inline"
+data-tex="n">n</span>-th roots ofunity), thus in this case <span
+class="katex-math"
+data-display="inline"
+data-tex="z^{1/n}">z^{1/n}</span> has <span
+class="katex-math"
+data-display="inline"
+data-tex="n">n</span> branches and those are <span
+class="katex-math"
+data-display="inline"
+data-tex="n">n</span>-th roots of <span
+class="katex-math"
+data-display="inline"
+data-tex="z">z</span>.
+</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">We can construct the Riemann surface of <span
+class="katex-math"
+data-display="inline"
+data-tex="z^{1/n}">z^{1/n}</span>, for <span
+class="katex-math"
+data-display="inline"
+data-tex="n \in  \mathbb {N}">n \in  \mathbb {N}</span> in the following way.</p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    We skip this for now.
+</p></div></section><section
+class="block hide-metadata"
+id="id-https-3a-2f-2fd-atif-2egithub-2eio-2foutput-2fconformal-mappings-2f"><header><h1><span
+class="taxon"></span>Conformal mappings <a
+class="slug"
+href="/output/conformal-mappings">[conformal-mappings]</a></h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+       An important (local, ofc) aspect of analytic functions is that they preserve angles between curves.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+    Let's first remember that a smooth curve in complex plane is a mapping <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma  : [0,1] \to  \mathbb {C}">\gamma  : [0,1] \to  \mathbb {C}</span> defined with <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma (t) = x(t) + iy(t)">\gamma (t) = x(t) + iy(t)</span>, where <span
+class="katex-math"
+data-display="inline"
+data-tex="x(t), y(t)">x(t), y(t)</span> are smooth real functions on <span
+class="katex-math"
+data-display="inline"
+data-tex="[0,1]">[0,1]</span>.
+</p><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b536-2c-20871-29"><header><h1><span
+class="taxon">Definition. </span>Tangent vector </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma : [0,1] \to  \mathbb {C}">\gamma : [0,1] \to  \mathbb {C}</span> be a smooth parametrised curve that passes through the point <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 = \gamma (0)">z_0 = \gamma (0)</span>. The vector <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma '(0) = (x'(0), y'(0))">\gamma '(0) = (x'(0), y'(0))</span> is called the <em>tangent vector</em> of the curve <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma ">\gamma </span> in point <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>.
+    </p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id--5b873-2c-201449-29"><header><h1><span
+class="taxon">Definition. </span>Angle between curves </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        The angle between two smooth parametrised curves <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma _1">\gamma _1</span> and <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma _2">\gamma _2</span> that pass through a common point <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span> is defined as the angle between the tangent vectors of those curves at <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>.
+    </p><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        If the curves <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma _1, \gamma _2">\gamma _1, \gamma _2</span> are curves as in the definition, then we can obtain the cosine of the angle <span
+class="katex-math"
+data-display="inline"
+data-tex="\varphi ">\varphi </span> between them with <span
+class="katex-math"
+data-display="block"
+data-tex="\cos {\varphi } = \frac {x_1'(0)x_2'(0) + y_1'(0)y_2'(0)}{|\gamma _1'(0)| \cdot  |\gamma _2'(0)|} \ .">\cos {\varphi } = \frac {x_1'(0)x_2'(0) + y_1'(0)y_2'(0)}{|\gamma _1'(0)| \cdot  |\gamma _2'(0)|} \ .</span></p></div></section><section
+class="block hide-metadata"
+data-taxon="Theorem"
+id="id--5b1452-2c-201842-29"><header><h1><span
+class="taxon">Theorem. </span> </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">
+        Let <span
+class="katex-math"
+data-display="inline"
+data-tex="\gamma :[0,1]\to  \mathbb {C}">\gamma :[0,1]\to  \mathbb {C}</span> be a smooth parametrised curve that passes through the point <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0 = \gamma (0)">z_0 = \gamma (0)</span> and let <span
+class="katex-math"
+data-display="inline"
+data-tex="f">f</span> be a complex function, analytic in <span
+class="katex-math"
+data-display="inline"
+data-tex="z_0">z_0</span>. Then the tangent to the curve <span
+class="katex-math"
+data-display="inline"
+data-tex="f \circ  \gamma ">f \circ  \gamma </span> that passes through the point <span
+class="katex-math"
+data-display="inline"
+data-tex="f(z_0)">f(z_0)</span> is given with <span
+class="katex-math"
+data-display="block"
+data-tex="(f \circ  \gamma )'(0) = f'(z_0)\gamma '(0).">(f \circ  \gamma )'(0) = f'(z_0)\gamma '(0).</span></p></div></section></div></section></div></section></div></section></footer></article></main></div></body></html>
